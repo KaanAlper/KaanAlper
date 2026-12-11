@@ -7,11 +7,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=c665e4a2"><img src="assets/stack-light.svg?v=01f36201" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/KaanAlper/logical-lunge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-logical-lunge-dark.svg?v=6daab83a"><img src="assets/project-logical-lunge-light.svg?v=436f3c13" width="49%" alt="logical-lunge"></picture></a>&nbsp;<a href="https://github.com/KaanAlper/Aegis-Authleniticator-Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aegis-authleniticator-linux-dark.svg?v=5d1750bb"><img src="assets/project-aegis-authleniticator-linux-light.svg?v=602f7b7b" width="49%" alt="aegis-linux"></picture></a>
+<a href="https://github.com/KaanAlper/logical-lunge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-logical-lunge-dark.svg?v=2dc9645c"><img src="assets/project-logical-lunge-light.svg?v=c5b81e1f" width="49%" alt="logical-lunge"></picture></a>&nbsp;<a href="https://github.com/KaanAlper/Aegis-Authleniticator-Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aegis-authleniticator-linux-dark.svg?v=5d1750bb"><img src="assets/project-aegis-authleniticator-linux-light.svg?v=602f7b7b" width="49%" alt="aegis-linux"></picture></a>
 
 <a href="https://github.com/KaanAlper/ByteForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-byteforge-dark.svg?v=2bc2ef61"><img src="assets/project-byteforge-light.svg?v=31acae47" width="49%" alt="ByteForge"></picture></a>&nbsp;<a href="https://github.com/KaanAlper/AsenaPlug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-asenaplug-dark.svg?v=e60a8520"><img src="assets/project-asenaplug-light.svg?v=ddbb0143" width="49%" alt="AsenaPlug"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=98342a4d"><img src="assets/activity-light.svg?v=1b230004" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=c1fc6dbe"><img src="assets/activity-light.svg?v=ebf333b1" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=2fba65ac"><img src="assets/streak-light.svg?v=e612140f" width="100%" alt="Streak"></picture>
 
