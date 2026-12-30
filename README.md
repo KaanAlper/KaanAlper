@@ -11,7 +11,7 @@
 
 <a href="https://github.com/KaanAlper/ByteForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-byteforge-dark.svg?v=2bc2ef61"><img src="assets/project-byteforge-light.svg?v=31acae47" width="49%" alt="ByteForge"></picture></a>&nbsp;<a href="https://github.com/KaanAlper/AsenaPlug"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-asenaplug-dark.svg?v=5c049a4c"><img src="assets/project-asenaplug-light.svg?v=d0bd93ee" width="49%" alt="AsenaPlug"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=ba3bc6cc"><img src="assets/activity-light.svg?v=5bf8925f" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=2ec3f121"><img src="assets/activity-light.svg?v=e968870b" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=105365ea"><img src="assets/streak-light.svg?v=7d1a72b3" width="100%" alt="Streak"></picture>
 
